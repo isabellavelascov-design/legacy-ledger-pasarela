@@ -2,7 +2,7 @@
 
 Hackathon **Legacy Ledger** (Truway × Comunidad JaveBlockchain, Stellar Apex) · Track **Pasarela de pagos**.
 
-**Demo en vivo:** _DEPLOY_URL_
+**Demo en vivo:** https://legacy-ledger-pasarela.vercel.app
 
 ## El problema
 
@@ -62,6 +62,7 @@ El creador de mercado publica una oferta "vendo COP, compro XLM" a una tasa de p
 ## Transacciones de ejemplo (Stellar Expert, testnet)
 
 - Donación de $50.000 convertida XLM → COP a la fundación: https://stellar.expert/explorer/testnet/tx/8fb73e375ab2264471bf5a7cd570e19d9dd058a4010ad81f1cd57ce8b042d7bf
+- Donación de $20.000 hecha desde el despliegue en Vercel: https://stellar.expert/explorer/testnet/tx/8fd6bc01790badc1210ca878fb4d8e8f1382c6f5134ded3a9ed13e506325aa14
 - Oferta del creador de mercado (liquidez COP/XLM): https://stellar.expert/explorer/testnet/tx/0b25010e5dafddef137a1b6ff08170ef85d0663f651e4ca164dff3f22ec144bc
 - Cuenta de la fundación: https://stellar.expert/explorer/testnet/account/GB6PR5VT25CQM6TR67PK2YDOS55H33JK3HLG724AMOIJR6G3FRLUKD3N
 
